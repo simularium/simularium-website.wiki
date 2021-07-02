@@ -1,4 +1,4 @@
-Sometimes, you want to test out your local changes to simularium-viewer in the context of simularium-website. Here's one way:
+Sometimes, you want to test out your local changes to simularium-viewer in the context of simularium-website. It's a good idea to do this on a branch that you keep up to date with the main branch so you don't have to revert these changes every time. Here's one way:
 
 1. In your local simularium-viewer project folder: run `npm run build`
 2. In your local simularium-website project folder:
