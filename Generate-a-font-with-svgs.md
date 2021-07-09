@@ -1,7 +1,7 @@
 1. SVGs need to be only fill: 
     * open svg in Illustrator
     * Select all, go to Open > Expand > Click OK
-    * make the art board come right to the edges of the object
+    * make the art board come right to the edges of the object to have standard amount of padding around the image. Make it smaller to add additional padding. 
     * export svg, click "use artboards" 
 2. Upload to iconmoon app: https://icomoon.io/app/#/select/font
 3. Download fonts
