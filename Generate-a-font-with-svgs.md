@@ -6,6 +6,7 @@
 2. Upload to iconmoon app: https://icomoon.io/app/#/select/font
 3. Download fonts
 4. Copy fonts/ into src/assets/fonts 
+5. If this is the first time adding this font, copy the @font-face code block from the icon moon style sheet, and then change the relative paths to point to your font files 
 5. Copy new icon style from style.css into src/style.css. Remove color attribute if it's there
 example:
 ```
